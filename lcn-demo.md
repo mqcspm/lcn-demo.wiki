@@ -7,4 +7,4 @@ lcn添加事务组过程：
 2. 进入切面后，通过调用AspectBeforeService获取TxTransaction；
 3. 通过transactionServerFactoryService.createTransactionServer判断是事务的开始还事务已经开始并进入到执行业务环节返回TransactionServer；
 4. 如果是事务的开始，则通过TxStartTransactionServerImpl来创建事务组；
-5.如果事务已经开始执行业务
+5. 如果事务已经开始执行业务
